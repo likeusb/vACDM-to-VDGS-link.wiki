@@ -8,7 +8,7 @@ The complexity of implementing the CDM to VDGS link depends on the airport you a
 You can see which vACCs are a part of the CDM implementation in [this list](https://cdm.vatsimspain.es/)
 
 # Initial Installation
-Download the latest version of the handler file from the [releases tab](https://github.com/likeusb/vACDM-to-VDGS-link/releases)
+Download the latest version of the handler and readme files from the [releases tab](https://github.com/likeusb/vACDM-to-VDGS-link/releases)
 
 You will have to rename the handler to the correct name format. To do this, find your profile's .ini filename. For example, mine is "essa-orbx-likeusb-GSX-VDGS". The handler file takes the name of the profile and appends a _handler, and instead of a .ini file, it is a .py file. The correct name for my profile would therefore be "essa-orbx-likeusb-GSX-VDGS_handler.py".
 
@@ -20,7 +20,7 @@ For airportATC, these are the controller callsigns the script will check for whe
 
 For handlerID, this is the prefix that will follow every debug message that the handler outputs. This is used to differentiate between GSX logs and handler logs. Ideally, keep this short and to the point, such as "<Your name>'s <Airport ICAO> Handler log: ". Note that a space is highly recommended after the colon (:) as otherwise logs might appear as "Linas' ESSA Handler log:Something something" as opposed to "Linas' ESSA Handler log: Something something".
 
-Also, make sure that when you add the handler to your profile, you inform the users to read the readme file and to set the CID in the profile, otherwise the system will not work.
+Once all of this is done, you should also modify the readme file to reflect the correct name in the very beginning. Do not change anything else. Make sure that when you add the handler to your profile, you inform the users to read the readme file and to set the CID in the profile, otherwise the system will not work.
 
 # More Detailed Implementation
 
