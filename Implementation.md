@@ -20,6 +20,8 @@ For airportATC, these are the controller callsigns the script will check for whe
 
 For handlerID, this is the prefix that will follow every debug message that the handler outputs. This is used to differentiate between GSX logs and handler logs. Ideally, keep this short and to the point, such as "<Your name>'s <Airport ICAO> Handler log: ". Note that a space is highly recommended after the colon (:) as otherwise logs might appear as "Linas' ESSA Handler log:Something something" as opposed to "Linas' ESSA Handler log: Something something".
 
+Also, make sure that when you add the handler to your profile, you inform the users to read the readme file and to set the CID in the profile, otherwise the system will not work.
+
 # More Detailed Implementation
 
 Of course, not every vACC uses the same CDM implementation, which means not all formats will be identical. If the vACC that manages your airport is not in the list, you will have to find out what the API URL is and adapt the data format. The relevant function to change for this is going to be `getvACDM()`. In order to avoid having to change anything else, you will have to find a way to get the following data:
